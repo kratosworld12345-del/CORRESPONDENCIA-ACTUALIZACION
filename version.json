@@ -1,12 +1,15 @@
 {
-  "version": "4.0.0",
+  "version": "4.0.1",
   "version_minima": "3.3.0",
-  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.0.0/ExportadorIFI_Setup.exe",
-  "sha256": "f0a0a122e511f4c6a653e1db69cfb2efec7f2d5739b6adbe509819cf12400451",
-  "tamano": 45794061,
+  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.0.1/ExportadorIFI_Setup.exe",
+  "sha256": "aadaac4b96ab904ee0f55a33a9a628abb0194efe1385cf9330e71aa4f00d7a75",
+  "tamano": 49495949,
   "novedades": [
     "Programa reescrito: la ventana es más rápida y se agranda sin parpadeos.",
     "Reglas con IA (Google Gemini) e importar o exportar reglas en TXT.",
-    "Macro de Word para quitar hojas en blanco."
+    "Macro de Word para quitar hojas en blanco.",
+    "Sellos de visto bueno: se anexa el sello y el programa lo pone, en círculo y a la izquierda, en las hojas que toca.",
+    "Hojas en blanco desde la misma ventana: cada documento queda en número par para imprimir a doble cara.",
+    "La lectura de hojas para los sellos es más rápida."
   ]
 }
