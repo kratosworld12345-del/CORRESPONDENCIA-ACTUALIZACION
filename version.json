@@ -1,10 +1,11 @@
 {
-  "version": "4.0.2",
+  "version": "4.0.3",
   "version_minima": "3.3.0",
-  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.0.2/ExportadorIFI_Setup.exe",
-  "sha256": "599e48e70fdf55b3674125423bbd66fa9c26a4f6d5be78c400b7bf1888208463",
-  "tamano": 49480536,
+  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.0.3/ExportadorIFI_Setup.exe",
+  "sha256": "e94e69dbca16180a9ce35bbd60a7bf5567105da610004aeff25b63cdf62fbbc9",
+  "tamano": 49478708,
   "novedades": [
+    "Exportar e importar perfiles completos (reglas y modelos) para pasarlos a otra PC, desde «Modelos y reglas».",
     "El texto de varios párrafos que cae en una viñeta del modelo sale con una viñeta por párrafo, sin líneas dobles.",
     "Programa reescrito: la ventana es más rápida y se agranda sin parpadeos.",
     "Reglas con IA (Google Gemini) e importar o exportar reglas en TXT.",
