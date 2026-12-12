@@ -1,10 +1,11 @@
 {
-  "version": "4.1.0",
+  "version": "4.1.1",
   "version_minima": "3.3.0",
-  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.1.0/ExportadorIFI_Setup.exe",
-  "sha256": "bb35fce4a5000f896a92de0d0e2e6fef5818af4d6e8696fab972ca2e92899a1d",
-  "tamano": 49541716,
+  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.1.1/ExportadorIFI_Setup.exe",
+  "sha256": "e4adadb6b0142551991f75d77af14bf2e62e474bc5efd7f378b17ae34192d8dc",
+  "tamano": 49504079,
   "novedades": [
+    "Nuevo botón «Buscar actualización» en la barra lateral: comprueba al momento si hay una versión nueva y siempre responde. La búsqueda ya funciona con proxies de empresa, espera más en redes lentas y deja en el registro por qué falló.",
     "La búsqueda de actualizaciones reintenta si la conexión falla y se repite cada 6 horas mientras el programa está abierto, para que la nueva versión llegue a todas las PC.",
     "Perfiles → «Nube…»: ve los perfiles que publicó el administrador y descárgalos con un clic, con todas sus reglas y modelos. Solo se instalan los que traen la firma del administrador.",
     "Las copias temporales de las vistas previas (con datos de la fila) se borran solas al abrir el programa, y la selección de filas acepta el guion largo «–» y el punto y coma.",
@@ -40,5 +41,5 @@
     "Hojas en blanco desde la misma ventana: cada documento queda en número par para imprimir a doble cara.",
     "La lectura de hojas para los sellos es más rápida."
   ],
-  "firma": "aD9jmC9cxCTU/LGXexGza3VYQ3veFi42K+WQ1N44B1gor9tUdmfYZph9+bU2EKEydWynW/Mfz7ucMGudHy3skg=="
+  "firma": "UtzzlPkJ3Q1D21cOH+0gb0J86XULGhyYHdPho/0BtOe3vud4f3Am4ts6MbU+wUZaRHBDr+MV0bv5n7LIETxlGQ=="
 }
