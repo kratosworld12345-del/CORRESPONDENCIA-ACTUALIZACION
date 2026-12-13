@@ -1,10 +1,20 @@
 {
-  "version": "4.1.1",
+  "version": "4.2.0",
   "version_minima": "3.3.0",
-  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.1.1/ExportadorIFI_Setup.exe",
-  "sha256": "e4adadb6b0142551991f75d77af14bf2e62e474bc5efd7f378b17ae34192d8dc",
-  "tamano": 49504079,
+  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.2.0/ExportadorIFI_Setup.exe",
+  "sha256": "16bcefa04f72491215a8dd60f9876328cb5694f3113bcb54346f753bdf9fcdf8",
+  "tamano": 49540041,
   "novedades": [
+    "Sellos: al quitar el fondo también se borran el papel grisáceo y los cuadros grises de las imágenes «sin fondo» falsas, con bordes más suaves. La casilla ya viene marcada.",
+    "Licencia: la comprobación del vencimiento es más fiable.",
+    "Las celdas combinadas del Excel ya llegan a todas sus filas, y se avisa de fórmulas sin resultado guardado, columnas con títulos casi iguales y porcentajes entre comillas.",
+    "Si Word se queda colgado, se puede cancelar o se cierra solo a los 20 minutos, sin cerrar el Word que usted tenga abierto.",
+    "Sellos: se rechazan imágenes gigantes, no se pisa un sello distinto con el mismo nombre y no se confunden con otras imágenes de su modelo.",
+    "Al unir en un solo Word se puede cancelar a mitad y salen bien los encabezados de páginas pares, los modelos que empiezan con tabla y los saltos entre cartas.",
+    "El TXT de reglas se lee también en «Unicode» del Bloc de notas, conserva las reglas desactivadas y las comillas, y Google se reintenta solo cuando está saturado.",
+    "En «IA» puede elegir de qué columnas del Excel salen datos.",
+    "La ventana ya no se congela con tablas grandes ni con carpetas o archivos de red, guardar en «Modelos y reglas» ya no cambia el modo, el PDF ni el filtro elegidos, y se avisa si hay dos ventanas del programa abiertas.",
+    "La licencia se vuelve a revisar mientras el programa está abierto y cada equipo reutiliza su sesión de conexión.",
     "Nuevo botón «Buscar actualización» en la barra lateral: comprueba al momento si hay una versión nueva y siempre responde. La búsqueda ya funciona con proxies de empresa, espera más en redes lentas y deja en el registro por qué falló.",
     "La búsqueda de actualizaciones reintenta si la conexión falla y se repite cada 6 horas mientras el programa está abierto, para que la nueva versión llegue a todas las PC.",
     "Perfiles → «Nube…»: ve los perfiles que publicó el administrador y descárgalos con un clic, con todas sus reglas y modelos. Solo se instalan los que traen la firma del administrador.",
@@ -41,5 +51,5 @@
     "Hojas en blanco desde la misma ventana: cada documento queda en número par para imprimir a doble cara.",
     "La lectura de hojas para los sellos es más rápida."
   ],
-  "firma": "UtzzlPkJ3Q1D21cOH+0gb0J86XULGhyYHdPho/0BtOe3vud4f3Am4ts6MbU+wUZaRHBDr+MV0bv5n7LIETxlGQ=="
+  "firma": "Pf1C+g5z+UvyghYRUnX4brok8OTgYepELzzNNIBZRL6XeRoUaXGfq591zULxgZMgAMDmiH+KAfEYONac0WO6cw=="
 }
