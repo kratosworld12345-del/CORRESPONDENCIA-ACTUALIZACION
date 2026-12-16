@@ -1,11 +1,11 @@
 {
-  "version": "4.2.1",
+  "version": "4.2.2",
   "version_minima": "3.3.0",
-  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.2.1/ExportadorIFI_Setup.exe",
-  "sha256": "e2b8382c079f35f628a4d26d75cfeb1ba847ebead6d776c4c61b66137c38835b",
-  "tamano": 49727771,
+  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.2.2/ExportadorIFI_Setup.exe",
+  "sha256": "973eb1a949ef5fb1e3d9d7a8d60e114940f4b7c9d92d88ccab0c3a5e8cc53d54",
+  "tamano": 49723185,
   "novedades": [
-    "Nuevo logo del programa: ahora aparece en el ícono, en las ventanas y en el instalador."
+    "Sellos: al guardar el Word sellado se reintenta unos instantes si el antivirus o Windows lo retienen, en vez de avisar de inmediato que está abierto."
   ],
-  "firma": "er82SJ/3qGCo/r1DaEeWnNk0wR/d0ywt/hANUfmAHDqIXRBQ/jO5bJrwx0amCwH5RsQ667+a2FgfT+OpjveLxg=="
+  "firma": "5xDAEQpXKLNo4YTUQPR2AzO0qSyqA1LVeq/54PO3o2cElPUhdu76xL6BnDX6mfXiL6LziSVEw8TI2XNpEH5Qmw=="
 }
