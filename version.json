@@ -1,11 +1,24 @@
 {
-  "version": "4.2.2",
+  "version": "4.3.0",
   "version_minima": "3.3.0",
-  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.2.2/ExportadorIFI_Setup.exe",
-  "sha256": "973eb1a949ef5fb1e3d9d7a8d60e114940f4b7c9d92d88ccab0c3a5e8cc53d54",
-  "tamano": 49723185,
+  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.3.0/ExportadorIFI_Setup.exe",
+  "sha256": "fb775de9183528361592eea1df4bbe62e561f9206144af2aedf9f0ec973e38c8",
+  "tamano": 49738625,
   "novedades": [
-    "Sellos: al guardar el Word sellado se reintenta unos instantes si el antivirus o Windows lo retienen, en vez de avisar de inmediato que está abierto."
+    "Reglas: se quitó «Proponer reglas con IA». El botón «Importar reglas (TXT)…» abre directo la importación de reglas en TXT, con la simulación de siempre.",
+    "Word unido: los encabezados, pies y notas de cartas de otros modelos conservan su estilo y sus listas; antes podían perder la letra o el tamaño.",
+    "Filas sin modelo: ahora se dice el motivo, y las reglas entienden igual 5 que 5.00.",
+    "Al guardar: si algo falla se muestra la causa real, y un cambio que no se pudo guardar vuelve a como estaba en vez de quedar solo en pantalla.",
+    "Word: cancelar mientras Word arranca ya no deja un Word oculto abierto, y quitar hojas en blanco del final respeta la línea antes de la firma.",
+    "Excel: si una fórmula (p. ej. BUSCARV) da #N/A y el modelo usa esa columna, ahora se avisa en la fila en vez de dejar el dato vacío sin decir nada.",
+    "Excel: si el libro está abierto en Excel con cambios sin guardar, o se guardó después de cargarlo, el programa ofrece guardarlo o recargarlo antes de leer y de generar.",
+    "Excel: los números salen con los decimales que muestra la celda (formato contable, porcentajes, etc.) y sin perder céntimos en montos grandes.",
+    "Excel: se avisa si hay datos muy abajo después de muchas filas vacías, y los encabezados repetidos ya no chocan con otro de igual nombre.",
+    "Word: los campos que cruzan párrafos, los formatos con texto entre comillas y «setiembre» se combinan bien; un campo de párrafo respeta su formato.",
+    "F5: lo elegido a mano y las marcas siguen a la misma persona aunque se inserten o borren filas en Excel; cambiar de perfil mantiene la hoja.",
+    "Más robusto: reintentos al convertir a PDF y al guardar, licencia con proxy de empresa y sin crear sesiones de más, y errores raros quedan registrados.",
+    "Perfiles: al exportar solo viajan el perfil y sus modelos; la nube reintenta bien una subida a medias.",
+    "IA: se tapan también celulares y columnas de teléfono o correo, y una respuesta con otra forma ya no da error."
   ],
-  "firma": "5xDAEQpXKLNo4YTUQPR2AzO0qSyqA1LVeq/54PO3o2cElPUhdu76xL6BnDX6mfXiL6LziSVEw8TI2XNpEH5Qmw=="
+  "firma": "OcVnw5jlgKf86A4l+8Xbs6Heg/cUw8ka0xIPLDb7j4iZvmJP1QWMInFEnKzP305ChGFPP4p8OMq+XcXmjjlv4w=="
 }
