@@ -1,10 +1,12 @@
 {
-  "version": "4.3.0",
+  "version": "4.3.1",
   "version_minima": "3.3.0",
-  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.3.0/ExportadorIFI_Setup.exe",
-  "sha256": "fb775de9183528361592eea1df4bbe62e561f9206144af2aedf9f0ec973e38c8",
-  "tamano": 49738625,
+  "instalador": "https://github.com/kratosworld12345-del/CORRESPONDENCIA-ACTUALIZACION/releases/download/v4.3.1/ExportadorIFI_Setup.exe",
+  "sha256": "d74b9eb0d144be92528e20afa1bbf1910fd858c29a3646e84673f0b08424588e",
+  "tamano": 49743437,
   "novedades": [
+    "Sellos: al anexar una imagen se elige entre guardarla con un nombre o usarla solo esta vez; la de prueba se olvida al cerrar la ventana.",
+    "Sellos: botones nuevos para cambiar el nombre de un sello guardado y para borrarlo, con confirmación.",
     "Reglas: se quitó «Proponer reglas con IA». El botón «Importar reglas (TXT)…» abre directo la importación de reglas en TXT, con la simulación de siempre.",
     "Word unido: los encabezados, pies y notas de cartas de otros modelos conservan su estilo y sus listas; antes podían perder la letra o el tamaño.",
     "Filas sin modelo: ahora se dice el motivo, y las reglas entienden igual 5 que 5.00.",
@@ -20,5 +22,5 @@
     "Perfiles: al exportar solo viajan el perfil y sus modelos; la nube reintenta bien una subida a medias.",
     "IA: se tapan también celulares y columnas de teléfono o correo, y una respuesta con otra forma ya no da error."
   ],
-  "firma": "OcVnw5jlgKf86A4l+8Xbs6Heg/cUw8ka0xIPLDb7j4iZvmJP1QWMInFEnKzP305ChGFPP4p8OMq+XcXmjjlv4w=="
+  "firma": "p+2sfOOcMkoYpp7MOgGQ4tCogQq4O7lkBtZ8RQMSmof2B712CrlgZ3aqSm0x8MeWW/fHkuD1LYa9EqDTNvWDbg=="
 }
